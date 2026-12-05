@@ -1,0 +1,17 @@
+name: hw4_stack
+base: ../laptop/L5_golf_mini.yaml
+seeds:
+- 1337
+- 42
+- 7
+runs:
+- name: stack
+  overrides:
+    model.mlp: leaky_relu2
+    model.value_residual: true
+- name: without_leaky_relu2
+  overrides:
+    model.value_residual: true
+- name: without_value_residual
+  overrides:
+    model.mlp: leaky_relu2

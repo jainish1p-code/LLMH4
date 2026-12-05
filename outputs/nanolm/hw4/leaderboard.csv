@@ -1,0 +1,2 @@
+bits,compressor,mean_bpb,sample_sd,mean_quantization_gap_bpb,mean_weights_bytes,max_artifact_bytes,all_seeds_fit,seeds,stride,config
+8,zlib,1.5778404910381225,0.003680652939998038,7.02206120993439e-05,6087985.666666667,6115861,True,"1337,42,7",128,nanolm/configs/laptop/HW4_final.yaml

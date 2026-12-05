@@ -1,0 +1,96 @@
+{
+ "run_dir": "outputs/nanolm/sweeps/hw4_stack/stack_s42",
+ "eval_seq_len": 512,
+ "eval_tokens": 2097152,
+ "quant_stride": 128,
+ "code_bytes": 21995,
+ "stride": [
+  {
+   "stride": 0,
+   "bpb": 1.6237497338632882,
+   "loss": 2.7068535078622586,
+   "sec": 6.946387199999663
+  },
+  {
+   "stride": 128,
+   "bpb": 1.5783051319880046,
+   "loss": 2.6310956016812113,
+   "sec": 26.869690256999093
+  }
+ ],
+ "quant": [
+  {
+   "bits": 8,
+   "compressor": "lzma",
+   "bytes": 6096484,
+   "bits_per_param": 7.387691853735072,
+   "artifact_bytes": 6118479,
+   "bpb": 1.5784070658874645,
+   "gap": 0.00010193389945989395
+  },
+  {
+   "bits": 8,
+   "compressor": "zlib",
+   "bytes": 6087271,
+   "bits_per_param": 7.376527581828763,
+   "artifact_bytes": 6109266,
+   "bpb": 1.5784070658874645,
+   "gap": 0.00010193389945989395
+  },
+  {
+   "bits": 6,
+   "compressor": "lzma",
+   "bytes": 4479340,
+   "bits_per_param": 5.4280440378601265,
+   "artifact_bytes": 4501335,
+   "bpb": 1.579789593948229,
+   "gap": 0.001484461960224337
+  },
+  {
+   "bits": 6,
+   "compressor": "zlib",
+   "bytes": 4617808,
+   "bits_per_param": 5.595838936625216,
+   "artifact_bytes": 4639803,
+   "bpb": 1.579789593948229,
+   "gap": 0.001484461960224337
+  },
+  {
+   "bits": 5,
+   "compressor": "lzma",
+   "bytes": 3725176,
+   "bits_per_param": 4.51415149927883,
+   "artifact_bytes": 3747171,
+   "bpb": 1.5845819075069734,
+   "gap": 0.006276775518968769
+  },
+  {
+   "bits": 5,
+   "compressor": "zlib",
+   "bytes": 4066416,
+   "bits_per_param": 4.927664594395385,
+   "artifact_bytes": 4088411,
+   "bpb": 1.5845819075069734,
+   "gap": 0.006276775518968769
+  },
+  {
+   "bits": 4,
+   "compressor": "lzma",
+   "bytes": 3015164,
+   "bits_per_param": 3.653762155444885,
+   "artifact_bytes": 3037159,
+   "bpb": 1.6032291964108016,
+   "gap": 0.024924064422797043
+  },
+  {
+   "bits": 4,
+   "compressor": "zlib",
+   "bytes": 3233226,
+   "bits_per_param": 3.9180087049329466,
+   "artifact_bytes": 3255221,
+   "bpb": 1.6032291964108016,
+   "gap": 0.024924064422797043
+  }
+ ],
+ "quant_reference_bpb": 1.5783051319880046
+}

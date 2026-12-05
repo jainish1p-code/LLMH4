@@ -1,0 +1,11 @@
+defaults:
+- L5_golf_mini.yaml
+name: HW4_final
+model:
+  mlp: leaky_relu2
+  value_residual: true
+eval:
+  sliding_stride: 128
+export:
+  quant_bits: 8
+  compressor: zlib

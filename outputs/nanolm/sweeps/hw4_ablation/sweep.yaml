@@ -1,0 +1,12 @@
+# Every model sees up to the L5 budget and uses the same 2,097,152 validation tokens.
+name: hw4_ablation
+base: ../laptop/L5_golf_mini.yaml
+seeds: [1337, 42, 7]
+runs:
+  - name: baseline
+  - name: leaky_relu2
+    overrides: {model.mlp: leaky_relu2}
+  - name: value_residual
+    overrides: {model.value_residual: true}
+  - name: value_lag_mix
+    overrides: {model.value_lag_mix: 0.125}

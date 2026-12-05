@@ -1,0 +1,10 @@
+torch>=2.4
+numpy
+PyYAML
+sentencepiece
+tiktoken
+pandas
+matplotlib
+scipy
+huggingface_hub
+pytest
